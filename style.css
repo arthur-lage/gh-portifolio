@@ -18,6 +18,22 @@ body {
   background-color: var(--cor-fundo);
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background-color: var(--cor-fundo);
+  color: var(--cor-destaque);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
 header,
 main,
 footer {

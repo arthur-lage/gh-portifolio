@@ -3,10 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Arthur Batista Lage e Silva, estudante de Engenharia de Computação no CEFET-MG. Conheça meus projetos, formação e contato.">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arthur Batista Lage e Silva | Portfólio">
+  <meta property="og:description" content="Projetos, formação e contato de Arthur Batista Lage e Silva, estudante de Engenharia de Computação no CEFET-MG.">
   <title>Arthur Batista Lage e Silva | Portfólio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
   <header>
     <div class="apresentacao">
       <h1>Arthur Batista Lage e Silva</h1>
@@ -17,7 +24,7 @@
       </p>
     </div>
 
-    <nav>
+    <nav aria-label="Navegação principal">
       <a href="#sobre">Sobre</a>
       <a href="#formacao">Formação</a>
       <a href="#projetos">Projetos</a>
@@ -25,9 +32,9 @@
     </nav>
   </header>
 
-  <main>
-    <section id="sobre">
-      <h2>Sobre mim</h2>
+  <main id="conteudo-principal">
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre mim</h2>
       <p>
         Sou estudante de Engenharia de Computação no CEFET-MG. Estou
         desenvolvendo minhas habilidades em desenvolvimento web e, por meio
@@ -36,16 +43,16 @@
       </p>
     </section>
 
-    <section id="formacao">
-      <h2>Formação</h2>
+    <section id="formacao" aria-labelledby="titulo-formacao">
+      <h2 id="titulo-formacao">Formação</h2>
       <p>
         <strong>Engenharia de Computação</strong> — Centro Federal de
         Educação Tecnológica de Minas Gerais (CEFET-MG).
       </p>
     </section>
 
-    <section id="projetos">
-      <h2>Projetos</h2>
+    <section id="projetos" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos</h2>
 
       <article class="projeto">
         <h3>Projeto Integrador Final</h3>
@@ -54,7 +61,8 @@
           integrador do curso de Git e GitHub. O desenvolvimento foi organizado
           em branches, Issues e Pull Requests.
         </p>
-        <a href="https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO">Ver no GitHub &rarr;</a>
+        <a href="https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO"
+           aria-label="Ver o Projeto Integrador Final no GitHub">Ver no GitHub <span aria-hidden="true">&rarr;</span></a>
       </article>
 
       <article class="projeto">
@@ -63,16 +71,17 @@
           Espaço reservado para o próximo projeto que será publicado neste
           portfólio.
         </p>
-        <a href="https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO">Ver no GitHub &rarr;</a>
+        <a href="https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO"
+           aria-label="Ver o próximo projeto no GitHub">Ver no GitHub <span aria-hidden="true">&rarr;</span></a>
       </article>
     </section>
 
-    <section id="contato">
-      <h2>Contato</h2>
-      <ul class="contato-lista">
-        <li><a href="https://github.com/SEU-USUARIO">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/SEU-PERFIL">LinkedIn</a></li>
-        <li><a href="mailto:seu-email@exemplo.com">E-mail</a></li>
+    <section id="contato" aria-labelledby="titulo-contato">
+      <h2 id="titulo-contato">Contato</h2>
+      <ul class="contato-lista" aria-label="Formas de contato">
+        <li><a href="https://github.com/SEU-USUARIO" aria-label="Abrir perfil do Arthur no GitHub">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/SEU-PERFIL" aria-label="Abrir perfil do Arthur no LinkedIn">LinkedIn</a></li>
+        <li><a href="mailto:seu-email@exemplo.com" aria-label="Enviar e-mail para o Arthur">E-mail</a></li>
       </ul>
     </section>
   </main>
