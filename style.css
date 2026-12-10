@@ -31,12 +31,48 @@ header {
   border-bottom: 1px solid var(--cor-borda);
 }
 
+.apresentacao {
+  padding: 1.5rem 0 1rem;
+}
+
+.subtitulo {
+  color: #4b5563;
+  font-size: 1.1rem;
+}
+
+.chamada {
+  max-width: 42rem;
+  margin: 1rem auto 0;
+  color: #374151;
+}
+
 nav a {
   margin: 0 0.75rem;
 }
 
 section {
   padding: 2rem 0;
+}
+
+section h2 {
+  border-left: 4px solid var(--cor-destaque);
+  padding-left: 0.75rem;
+}
+
+.projeto h3 {
+  margin-top: 0;
+}
+
+.projeto a {
+  font-weight: 600;
+}
+
+.contato-lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
 
 article {
