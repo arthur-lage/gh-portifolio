@@ -119,3 +119,37 @@ footer {
   text-align: center;
   border-top: 1px solid var(--cor-borda);
 }
+
+@media (max-width: 600px) {
+  header,
+  main,
+  footer {
+    padding: 1rem;
+  }
+
+  .apresentacao {
+    padding: 1rem 0 0.75rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.25rem 0;
+  }
+
+  section {
+    padding: 1.5rem 0;
+  }
+
+  .contato-lista {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  article {
+    padding: 0.875rem 1rem;
+  }
+}
