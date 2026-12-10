@@ -33,6 +33,45 @@ gh-portifolio/
 └── style.css       # folha de estilos externa
 ```
 
+## Como usar
+
+### Pré-requisitos
+
+- Um navegador web moderno
+- Opcional: Python 3, caso prefira servir os arquivos localmente
+
+### Executando localmente
+
+1. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/arthur-lage/gh-portifolio.git
+   ```
+
+2. Entre na pasta do projeto:
+
+   ```bash
+   cd gh-portifolio
+   ```
+
+3. Abra o arquivo `index.html` no navegador. Como alternativa, inicie um
+   servidor local:
+
+   ```bash
+   python -m http.server 8000
+   ```
+
+4. Acesse `http://localhost:8000` no navegador.
+
+Não há etapas de instalação de dependências nem de build: o projeto é
+totalmente estático.
+
+## Site publicado
+
+A versão publicada com GitHub Pages está disponível em:
+
+**https://arthur-lage.github.io/gh-portifolio/**
+
 ## Autor
 
 Arthur Batista Lage e Silva — estudante de Engenharia de Computação no
