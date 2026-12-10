@@ -1,7 +1,7 @@
 :root {
   --cor-fundo: #ffffff;
-  --cor-texto: #222222;
-  --cor-destaque: #2563eb;
+  --cor-texto: #111827;
+  --cor-destaque: #1d4ed8;
   --cor-superficie: #f3f4f6;
   --cor-borda: #d1d5db;
 }
@@ -16,6 +16,22 @@ body {
   line-height: 1.6;
   color: var(--cor-texto);
   background-color: var(--cor-fundo);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background-color: var(--cor-fundo);
+  color: var(--cor-destaque);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
 }
 
 header,
@@ -36,18 +52,20 @@ header {
 }
 
 .subtitulo {
-  color: #4b5563;
+  color: #374151;
   font-size: 1.1rem;
 }
 
 .chamada {
   max-width: 42rem;
   margin: 1rem auto 0;
-  color: #374151;
+  color: #1f2937;
 }
 
 nav a {
-  margin: 0 0.75rem;
+  display: inline-block;
+  margin: 0 0.5rem;
+  padding: 0.35rem 0.6rem;
 }
 
 section {
@@ -87,7 +105,51 @@ a {
   color: var(--cor-destaque);
 }
 
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 footer {
   text-align: center;
   border-top: 1px solid var(--cor-borda);
+}
+
+@media (max-width: 600px) {
+  header,
+  main,
+  footer {
+    padding: 1rem;
+  }
+
+  .apresentacao {
+    padding: 1rem 0 0.75rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.25rem 0;
+  }
+
+  section {
+    padding: 1.5rem 0;
+  }
+
+  .contato-lista {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  article {
+    padding: 0.875rem 1rem;
+  }
 }
